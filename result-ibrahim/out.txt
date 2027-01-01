@@ -1,0 +1,35 @@
+Microsoft Windows NT 10.0.26100.0
+== installed i1.exe 1:03:23 PM
+Sloppyslop 1.0.0.0 19 MB
+Sloppyslop.Run 1.0.1.0 67 MB
+  log.txt 91 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.1.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Run.exe 3803136 1.0.1.0
+== after waiting 1:06:44 PM
+Sloppyslop 1.0.0.0 33 MB
+Sloppyslop.Run 1.0.2.0 51 MB
+  log.txt 219 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Old.exe 3803136 1.0.1.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+== installed sent-ibrahim.exe over it 1:07:29 PM
+Sloppyslop 1.0.0.0 18 MB
+Sloppyslop.Run 1.0.2.0 62 MB
+  log.txt 340 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+== log
+2027-01-01 1:02:43 PM starter on
+2027-01-01 1:02:46 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:04:45 PM updated to 2
+2027-01-01 1:04:47 PM new version
+2027-01-01 1:04:49 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:06:44 PM closed
+2027-01-01 1:06:45 PM starter on
+2027-01-01 1:06:47 PM started, zoom 2, floor 720 of 768
