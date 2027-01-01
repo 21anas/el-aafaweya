@@ -5,6 +5,7 @@ function State($n) { "== $n $(Get-Date -Format T)"; Get-Process Sloppyslop* -Err
 & {
   [Environment]::OSVersion.VersionString; Start-Process "$PWD\files\$first"; Start-Sleep 40; State "installed $first"; Shot 1
   Start-Sleep $wait; State "after waiting"; Shot 2
+  if ($name -eq 'stuck') { Start-Process "$h\Sloppyslop.exe"; Start-Sleep 30; State 'double-clicked again' }
   if ($then) { Start-Process "$PWD\files\$then"; Start-Sleep 45; State "installed $then over it"; Shot 3 }
   "== log"; Get-Content "$h\log.txt" -Encoding UTF8
 } *>&1 | Out-File "$o\out.txt" -Encoding utf8 -Width 300
