@@ -1,0 +1,37 @@
+Microsoft Windows NT 10.0.26100.0
+== installed a1.exe 1:03:22 PM
+Sloppyslop 1.0.0.0 19 MB
+Sloppyslop.Run 1.0.1.0 66 MB
+  log.txt 91 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.1.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Run.exe 3803136 1.0.1.0
+== after waiting 1:06:43 PM
+Sloppyslop 1.0.0.0 34 MB
+Sloppyslop.Run 1.0.2.0 51 MB
+  log.txt 317 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Old.exe 3803136 1.0.1.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+== installed sent-friends.exe over it 1:07:28 PM
+Sloppyslop 1.0.0.0 18 MB
+Sloppyslop.Run 1.0.2.0 62 MB
+  log.txt 438 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+== log
+2027-01-01 1:02:42 PM starter on
+2027-01-01 1:02:45 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:03:26 PM now: shout Zeyad, Youssef
+2027-01-01 1:04:43 PM updated to 2
+2027-01-01 1:04:46 PM new version
+2027-01-01 1:04:48 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:05:18 PM now: shout Zeyad, Youssef
+2027-01-01 1:06:43 PM closed
+2027-01-01 1:06:44 PM starter on
+2027-01-01 1:06:46 PM started, zoom 2, floor 720 of 768
