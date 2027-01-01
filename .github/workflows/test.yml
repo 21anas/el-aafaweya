@@ -5,7 +5,7 @@ jobs:
   t:
     runs-on: windows-latest
     timeout-minutes: 15
-    strategy: { fail-fast: false, matrix: { include: [ { n: update, a: a1.exe, b: sent-friends.exe, w: 200 }, { n: back, a: b2.exe, b: "", w: 240 }, { n: stuck, a: c9.exe, b: "", w: 5 }, { n: ibrahim, a: i1.exe, b: sent-ibrahim.exe, w: 200 } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { n: update, a: a1.exe, b: sent-friends.exe, w: 200 }, { n: back, a: b2.exe, b: "", w: 240 }, { n: ibrahim, a: i1.exe, b: sent-ibrahim.exe, w: 200 } ] } }
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
@@ -14,4 +14,4 @@ jobs:
         run: |
           cat "result-${{ matrix.n }}/out.txt"
           git config user.name test; git config user.email test@users.noreply.github.com
-          git checkout -q -b "result-${{ matrix.n }}"; git add "result-${{ matrix.n }}"; git commit -qm "result"; git push -q origin "result-${{ matrix.n }}"
+          git checkout -q -b "final-${{ matrix.n }}"; git add "result-${{ matrix.n }}"; git commit -qm "result"; git push -q origin "final-${{ matrix.n }}"
