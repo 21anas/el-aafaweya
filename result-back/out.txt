@@ -1,0 +1,32 @@
+Microsoft Windows NT 10.0.26100.0
+== installed b2.exe 1:03:24 PM
+Sloppyslop 1.0.0.0 19 MB
+Sloppyslop.Run 1.0.2.0 66 MB
+  log.txt 91 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+== after waiting 1:07:24 PM
+Sloppyslop 1.0.0.0 18 MB
+Sloppyslop.Run 1.0.2.0 49 MB
+  bad.txt 1 
+  log.txt 546 
+  settings.ini 76 
+  Sloppyslop.Core.exe 3803136 1.0.2.0
+  Sloppyslop.exe 3936256 1.0.0.0
+  Sloppyslop.Old.exe 3803136 1.0.2.0
+  Sloppyslop.Run.exe 3803136 1.0.2.0
+  bad: 3
+== log
+2027-01-01 1:02:44 PM starter on
+2027-01-01 1:02:46 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:03:52 PM now: shout Zeyad, Youssef
+2027-01-01 1:04:44 PM updated to 3
+2027-01-01 1:04:47 PM new version
+2027-01-01 1:04:49 PM stopped by itself, code 1, time 1
+2027-01-01 1:04:53 PM stopped by itself, code 1, time 2
+2027-01-01 1:04:57 PM stopped by itself, code 1, time 3
+2027-01-01 1:05:01 PM version 3 does not work, back to 2
+2027-01-01 1:05:03 PM started, zoom 2, floor 720 of 768
+2027-01-01 1:05:26 PM now: shout Zeyad, Youssef
