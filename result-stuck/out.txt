@@ -1,0 +1,27 @@
+Microsoft Windows NT 10.0.26100.0
+== installed c9.exe 1:17:18 PM
+Sloppyslop 1.0.0.0 19 MB
+  log.txt 205 
+  Sloppyslop.Core.exe 115712 1.0.9.0
+  Sloppyslop.exe 248832 1.0.0.0
+  Sloppyslop.Run.exe 115712 1.0.9.0
+== after waiting 1:17:25 PM
+Sloppyslop 1.0.0.0 19 MB
+  log.txt 205 
+  Sloppyslop.Core.exe 115712 1.0.9.0
+  Sloppyslop.exe 248832 1.0.0.0
+  Sloppyslop.Run.exe 115712 1.0.9.0
+== double-clicked again 1:17:55 PM
+Sloppyslop 1.0.0.0 20 MB
+  log.txt 376 
+  Sloppyslop.Core.exe 115712 1.0.9.0
+  Sloppyslop.exe 248832 1.0.0.0
+  Sloppyslop.Run.exe 115712 1.0.9.0
+== log
+2027-01-01 1:16:39 PM starter on
+2027-01-01 1:16:40 PM stopped by itself, code 1, time 1
+2027-01-01 1:16:44 PM stopped by itself, code 1, time 2
+2027-01-01 1:16:48 PM stopped by itself, code 1, time 3
+2027-01-01 1:17:27 PM stopped by itself, code 1, time 1
+2027-01-01 1:17:31 PM stopped by itself, code 1, time 2
+2027-01-01 1:17:35 PM stopped by itself, code 1, time 3
